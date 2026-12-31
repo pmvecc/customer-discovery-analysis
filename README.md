@@ -2,10 +2,11 @@
 Analyze customer discovery interview data using Bayesian inference
 
 # Customer Discovery Interview Analysis
-This software was created in support of a research project, and is accompanied by a manuscript. The aim of this manuscript was to analyze customer discovery interview data using Bayesian inference to compute customer segment - value proposition (CS-VP) pair strengths.
+This software was created in support of a research project, and is accompanied by a manuscript. The aim of this manuscript was to analyze customer discovery interview data using Bayesian inference to compute customer segment - value proposition (CS-VP) pair strengths. This code package will reproduce quantitative results and figures from the manuscript, and can also be used as a basis for your own analysis.
 
 ## Data
-The dataset used in this analysis is `_sample_input.csv`. It is an anonymized wide-format table where each row represents one interview, with columns for interview metadata, CS score, and individual VP scores.
+The dataset used in this analysis is `_sample_input.csv`. It is an anonymized wide-format table where each row represents one interview, with columns for interview metadata, CS score, and individual VP scores. 
+
 
 ## Research Questions:
    1. What quantitative insights can be extracted from a qualitative dataset? 
@@ -28,6 +29,20 @@ Consequently, there were 4 valid outcomes for each CS-VP pair per interview:
 
 Initially a naive approach was taken where no treatment was applied to the dataset. This approach produced results with low signal-to-noise ratio (SNR). Valid signals consisted of outcomes 1, 3, and 4, while outcome 2 was categorized as noise. The proposed treatment was to censor the ambiguous rejections.
 
+## Test conditions:
+- **naive**: inference over the raw dataset, where VPs of value to the interview subject are scored 1 and all other hypotheses are scored 0.
+
+- **censored**: inference over the dataset which accounts for non-exhaustive testing. Since failure to mention VPs does not necessarily indicate absence of need, the only true zeroes are explicit rejections and implicit rejections where the interview subject indicates no unmet needs.
+
+## Priors used:
+- **bayes_laplace**: Beta(alpha = 1, beta = 1)
+- **bell_shaped_10**: Beta(alpha = 10, beta = 10)
+- **beta_1_10**: Beta(alpha = 1, beta = 10)
+- **beta_10_1**: Beta(alpha = 10, beta = 1)
+
+Note: Asymmetrical priors skewed toward success are unlikely for a naive approach, but possible due to snowball sampling schemas employed during customer discovery interviews.
+
+# 
 ## Requirements
 
 - Python 3.9 or later (developed on Python 3.14)
@@ -54,3 +69,22 @@ Initially a naive approach was taken where no treatment was applied to the datas
    ```bash
    pip install -r requirements.txt
    ```
+
+## Running the analysis
+
+Analysis scripts are located in `analysis.py`. To run all the methods: 
+
+```bash
+python analysis.py
+```
+
+Output saved to: `outputs/`
+
+### Tables and Figures:
+- **Table 1:** Summary statistic table comparing response metrics for all treatments
+- **Table 2:** Summary statistic table comparing mean posterior likelihoods for all treatments
+- **Figure 1:** Heatmaps comparing mean posterior likelihood and sample sizes for Naive and Censored treatments 
+- **Figure 2:** Sensitivity analysis comparing all treatments
+- **Table 3:** Rank correlation table comparing all treatments
+- **Figure S1:** Heatmaps showing credible intervals for Naive and Censored treatments
+- **Figure S2:** Scatter plots showing algorithm performance for simulated datasets
