@@ -1,0 +1,134 @@
+,Type,Industry,Role,Region,CS,CS_score,VP1,VP2,VP3,VP4,VP5,VP6,VP7,VP8,VP9
+0,In Person,Water Treatment,Manager,Gulf of Mexico,CS6,0,0,0,0,0,0,0,0,0,0
+1,In Person,Water Treatment,Engineer,Gulf of Mexico,CS6,1,,,1,1,,,,1,
+2,In Person,Water Treatment,Engineer,Gulf of Mexico,CS6,0,0,0,0,0,0,0,0,0,0
+3,In Person,Water Treatment,Technician,Gulf of Mexico,CS6,1,,,,1,,,,,
+4,In Person,Water Treatment,Technician,Gulf of Mexico,CS6,1,,,,1,,,,,
+5,In Person,Oil and Gas,Engineer,Gulf of Mexico,CS2,1,,1,,1,,,1,,1
+6,In Person,Oil and Gas,Administrator,Gulf of Mexico,CS2,1,,1,,1,1,,,,
+7,In Person,Environmental Conservation,Manager,Gulf of Mexico,CS3,0,0,0,0,0,0,0,0,0,0
+8,In Person,Environmental Regulation,Regulator,North Atlantic US,CS5,1,,,,1,,1,,,
+9,Phone Call,Environmental Remediation,Executive,Gulf of Mexico,CS7,1,,,,,,1,,,
+10,In Person,Environmental Regulation,Regulator,Gulf of Mexico,CS3,0,0,0,0,0,0,0,0,0,0
+11,In Person,Environmental Regulation,Regulator,Gulf of Mexico,CS3,0,0,0,0,0,0,0,0,0,0
+12,In Person,Environmental Regulation,Regulator,Gulf of Mexico,CS3,1,,,,1,,1,,,
+13,In Person,Environmental Remediation,Consultant,Gulf of Mexico,CS2,0,0,0,0,0,0,0,0,0,0
+14,In Person,Environmental Remediation,Manager,Gulf of Mexico,CS7,1,,,,1,,1,1,,1
+15,In Person,Environmental Remediation,Manager,Gulf of Mexico,CS7,1,,,,1,,1,1,,1
+16,In Person,Environmental Remediation,Technician,Gulf of Mexico,CS7,1,,,,,,1,,,
+17,In Person,Environmental Remediation,Administrator,Gulf of Mexico,CS7,1,,,,1,,1,1,,1
+18,In Person,Water Treatment,Manager,Gulf of Mexico,CS5,1,,,,,,,1,1,1
+19,In Person,Water Treatment,Technician,Gulf of Mexico,CS5,1,,,,1,,,,,
+20,Video Chat,Environmental Regulation,Manager,Gulf of Mexico,CS7,0,0,0,0,0,0,0,0,0,0
+21,In Person,Oil and Gas,Regulator,Gulf of Mexico,CS2,0,0,0,0,0,0,0,0,0,0
+22,In Person,Oil and Gas,Regulator,Gulf of Mexico,CS2,0,0,0,0,0,0,0,0,0,0
+23,In Person,Oil and Gas,Regulator,Gulf of Mexico,CS2,0,0,0,0,0,0,0,0,0,0
+24,Video Chat,Environmental Regulation,Manager,South Pacific US,CS5,0,0,0,0,0,0,0,0,0,0
+30,In Person,Environmental Conservation,Manager,South Atlantic US,CS6,0,0,0,0,0,0,0,0,0,0
+31,Video Chat,Environmental Regulation,Scientist,Rocky Mountains,CS2,1,,1,,1,1,,,,
+32,In Person,Environmental Regulation,Regulator,South Atlantic US,CS1,0,0,0,0,0,0,0,0,0,0
+33,In Person,Environmental Remediation,Scientist,Rocky Mountains,CS1,1,,,,1,,1,,1,
+34,In Person,Environmental Remediation,Engineer,South Atlantic US,CS3,0,0,0,0,0,0,0,0,0,0
+35,In Person,Environmental Remediation,Manager,North Pacific US,CS1,1,1,1,,1,,,,1,
+36,Video Chat,Emergency Response,Salesperson,Gulf of Mexico,CS7,1,,,,1,,1,,1,
+37,In Person,Environmental Remediation,Engineer,South Atlantic US,CS1,1,,,,,,,,1,
+38,Phone Call,Environmental Remediation,Scientist,Gulf of Mexico,CS7,1,1,,,1,,,,,
+39,In Person,Environmental Regulation,Regulator,South Atlantic US,CS5,1,,,,,,,,,
+40,Phone Call,Emergency Response,Regulator,South Atlantic US,CS7,1,,,,,,1,,,
+41,In Person,Environmental Remediation,Scientist,South Atlantic US,CS7,1,,,,1,,1,1,1,
+42,Phone Call,Environmental Remediation,Scientist,Rocky Mountains,CS5,1,,1,,1,,1,,,1
+44,Phone Call,Emergency Response,Manager,North Pacific US,CS7,1,,,,1,,1,1,1,1
+45,Phone Call,Environmental Remediation,Salesperson,South Atlantic US,CS7,1,,,,1,,,,,1
+46,Video Chat,Water Treatment,Scientist,Rocky Mountains,CS5,1,1,1,,,,,,,
+47,In Person,Environmental Remediation,Consultant,North Atlantic US,CS7,1,,,,,,1,,,
+48,In Person,Environmental Remediation,Manager,South Atlantic US,CS7,1,,,,,,1,1,,1
+49,In Person,Environmental Remediation,Technician,South Atlantic US,CS7,1,,,,1,1,,1,,1
+50,Video Chat,Environmental Regulation,Scientist,North Atlantic US,CS2,1,,1,1,1,1,,,,1
+51,Video Chat,Environmental Regulation,Scientist,North Atlantic US,CS2,1,,1,,1,,,1,,1
+52,In Person,Environmental Regulation,Administrator,South Atlantic US,CS6,1,,,1,1,,,,1,
+53,In Person,Environmental Regulation,Regulator,North Atlantic US,CS6,1,,,,1,,1,,1,
+54,Video Chat,Environmental Remediation,Consultant,South Atlantic US,CS7,1,,,,1,,1,1,,1
+55,Video Chat,Environmental Remediation,Engineer,South Atlantic US,CS7,0,0,0,0,0,0,0,0,0,0
+56,In Person,Water Treatment,Consultant,South Atlantic US,CS6,1,,,,1,,,,,1
+57,In Person,Water Treatment,Administrator,South Atlantic US,CS6,1,,,,,,,,,
+59,In Person,Water Treatment,Regulator,South Atlantic US,CS5,1,,,,1,,1,1,1,1
+60,In Person,Environmental Regulation,Manager,North Atlantic US,CS6,1,,,,,,,,,
+61,In Person,Environmental Remediation,Executive,Midwest US,CS6,1,,,,,,,,,
+62,In Person,Environmental Regulation,Executive,North Atlantic US,CS6,1,,,,1,,1,1,1,1
+63,In Person,Environmental Remediation,Administrator,Gulf of Mexico,CS5,1,,,,1,,1,1,,1
+64,In Person,Water Treatment,Engineer,Midwest US,CS5,1,,1,1,1,,1,1,1,1
+65,In Person,Water Treatment,Manager,South Atlantic US,CS5,1,,1,1,,,,,,
+66,In Person,Environmental Regulation,Administrator,Midwest US,CS3,1,,1,,1,,1,1,,
+67,In Person,Environmental Regulation,Regulator,Gulf of Mexico,CS6,1,,,,,,,,1,
+68,In Person,Environmental Regulation,Regulator,North Atlantic US,CS6,0,0,0,0,0,0,0,0,0,0
+69,In Person,Environmental Regulation,Regulator,North Atlantic US,CS6,0,0,0,0,0,0,0,0,0,0
+70,In Person,Environmental Regulation,Consultant,South Atlantic US,CS1,1,,,,1,,1,,,
+71,In Person,Environmental Remediation,Consultant,Midwest US,CS6,0,0,0,0,0,0,0,0,0,0
+72,In Person,Environmental Remediation,Consultant,Midwest US,CS6,0,0,0,0,0,0,0,0,0,0
+73,In Person,Water Treatment,Executive,Midwest US,CS5,1,,,,,,1,,,
+74,In Person,Water Treatment,Administrator,North Atlantic US,CS5,1,,,,1,,1,1,,1
+75,In Person,Environmental Regulation,Manager,South Pacific US,CS5,1,,,,1,,1,1,1,1
+76,Phone Call,Emergency Response,Regulator,South Atlantic US,CS7,1,,1,,1,,1,1,1,1
+77,In Person,Environmental Regulation,Regulator,South Atlantic US,CS6,0,0,0,0,0,0,0,0,0,0
+78,In Person,Oil and Gas,Administrator,Gulf of Mexico,CS2,1,,1,,1,,,1,,1
+79,In Person,Environmental Regulation,Administrator,Gulf of Mexico,CS2,1,,,,1,,1,,,
+80,In Person,Oil and Gas,Executive,Gulf of Mexico,CS2,0,0,0,0,0,0,0,0,0,0
+81,In Person,Oil and Gas,Salesperson,Gulf of Mexico,CS2,1,,1,,,,,,,
+82,In Person,Environmental Remediation,Consultant,Midwest US,CS2,1,,1,,1,1,,1,1,1
+83,In Person,Environmental Remediation,Executive,North Atlantic US,CS2,1,,,,,1,,,,
+84,In Person,Oil and Gas,Manager,Gulf of Mexico,CS2,0,0,0,0,0,0,0,0,0,0
+85,In Person,Oil and Gas,Executive,Rocky Mountains,CS2,0,0,0,0,0,0,0,0,0,0
+86,In Person,Oil and Gas,Executive,Midwest US,CS2,1,,,,,,1,,,
+87,In Person,Oil and Gas,Executive,Gulf of Mexico,CS2,1,,1,1,1,,1,1,,
+88,In Person,Environmental Remediation,Consultant,Gulf of Mexico,CS5,0,0,0,0,0,0,0,0,0,0
+89,In Person,Environmental Regulation,Regulator,Gulf of Mexico,CS2,1,,1,,,,1,1,,1
+91,In Person,Environmental Remediation,Technician,North Pacific US,CS7,0,0,0,0,0,0,0,0,0,0
+92,In Person,Environmental Remediation,Technician,North Pacific US,CS7,0,0,0,0,0,0,0,0,0,0
+93,In Person,Emergency Response,Manager,North Pacific US,CS7,1,,1,,,,1,1,,1
+94,In Person,Emergency Response,Regulator,North Pacific US,CS7,1,,,,1,,1,1,,1
+95,In Person,Emergency Response,Manager,North Pacific US,CS7,1,1,,,1,,1,1,,1
+96,In Person,Environmental Remediation,Scientist,North Pacific US,CS7,1,,,,1,,1,,1,1
+97,In Person,Emergency Response,Technician,North Pacific US,CS7,1,,1,1,1,,1,1,1,1
+98,In Person,Emergency Response,Salesperson,North Pacific US,CS7,0,0,0,0,0,0,0,0,0,0
+99,In Person,Environmental Remediation,Technician,North Pacific US,CS7,0,0,0,0,0,0,0,0,0,0
+100,In Person,Environmental Remediation,Consultant,North Pacific US,CS7,1,,,,1,,1,1,,1
+101,In Person,Emergency Response,Administrator,North Pacific US,CS7,1,,,,,,1,1,,1
+102,In Person,Emergency Response,Salesperson,North Pacific US,CS7,1,,,,,,1,1,,1
+103,In Person,Emergency Response,Manager,North Pacific US,CS7,1,,1,,1,,1,,,1
+104,In Person,Environmental Remediation,Manager,North Pacific US,CS7,1,1,1,1,1,,1,1,1,1
+105,In Person,Environmental Remediation,Administrator,North Pacific US,CS7,1,,,,,,,,,
+106,In Person,Environmental Remediation,Scientist,North Pacific US,CS7,1,,1,1,1,,1,1,1,
+108,In Person,Environmental Remediation,Technician,North Pacific US,CS7,1,,1,1,1,,,,,
+109,In Person,Environmental Remediation,Manager,North Pacific US,CS7,1,,,,,,,,,
+110,In Person,Environmental Remediation,Manager,North Pacific US,CS7,1,,,,1,,,,,
+111,In Person,Environmental Regulation,Consultant,Rocky Mountains,CS4,1,,,,1,,,,,
+112,In Person,Oil and Gas,Technician,North Pacific US,CS7,1,1,,,1,,,,,1
+113,In Person,Environmental Conservation,Regulator,North Pacific US,CS4,1,1,,1,,,,,1,
+114,In Person,Environmental Remediation,Manager,North Pacific US,CS7,1,,,,,,1,,,1
+115,In Person,Environmental Conservation,Regulator,North Pacific US,CS4,0,0,0,0,0,0,0,0,0,0
+118,In Person,Oil and Gas,Engineer,Gulf of Mexico,CS2,0,0,0,0,0,0,0,0,0,0
+119,In Person,Oil and Gas,Salesperson,Gulf of Mexico,CS2,0,0,0,0,0,0,0,0,0,0
+120,In Person,Oil and Gas,Engineer,Gulf of Mexico,CS2,1,1,1,,1,,,,,1
+121,In Person,Oil and Gas,Scientist,Gulf of Mexico,CS2,1,1,1,,1,1,,,1,1
+122,In Person,Oil and Gas,Administrator,Gulf of Mexico,CS2,1,1,1,,,,,1,,
+123,In Person,Oil and Gas,Administrator,South Pacific US,CS2,0,0,0,0,0,0,0,0,0,0
+124,In Person,Oil and Gas,Executive,Gulf of Mexico,CS2,1,1,1,,1,,,1,,1
+125,In Person,Emergency Response,Regulator,Gulf of Mexico,CS7,1,,,,1,,1,,1,1
+126,In Person,Environmental Remediation,Salesperson,North Pacific US,CS7,0,0,0,0,0,0,0,0,0,0
+130,Phone Call,Environmental Remediation,Manager,North Pacific US,CS7,1,,1,,1,,1,1,,1
+131,Phone Call,Water Treatment,Salesperson,International,CS5,1,1,,,,,1,1,,
+132,In Person,Water Treatment,Technician,South Atlantic US,CS5,1,,1,,1,,,1,,
+133,In Person,Environmental Remediation,Scientist,South Atlantic US,CS3,1,,,,1,,1,1,1,1
+135,Phone Call,Emergency Response,Manager,Gulf of Mexico,CS7,1,,,,1,,1,1,,1
+136,In Person,Environmental Remediation,Manager,South Atlantic US,CS7,1,1,1,1,,,,1,,1
+137,Phone Call,Emergency Response,Manager,North Pacific US,CS7,1,,,,1,,,,,1
+138,Video Chat,Environmental Regulation,Administrator,North Pacific US,CS4,1,,,,1,,1,1,1,1
+140,Phone Call,Oil and Gas,Scientist,Gulf of Mexico,CS2,1,,1,,1,,1,1,,1
+141,Phone Call,Environmental Remediation,Consultant,South Pacific US,CS7,0,0,0,0,0,0,0,0,0,0
+143,In Person,Environmental Regulation,Administrator,South Atlantic US,CS7,1,,,,1,,1,,1,
+148,In Person,Environmental Regulation,Technician,South Atlantic US,CS4,1,,,,1,,1,1,1,1
+149,In Person,Environmental Remediation,Manager,South Atlantic US,CS4,1,,,,1,,,,,
+152,Phone Call,Oil and Gas,Technician,Gulf of Mexico,CS2,1,,1,,1,1,,1,1,1
+153,In Person,Environmental Remediation,Consultant,Gulf of Mexico,CS5,0,0,0,0,0,0,0,0,0,0
+154,In Person,Environmental Remediation,Consultant,South Atlantic US,CS7,0,0,0,0,0,0,0,0,0,0
+155,Video Chat,Water Treatment,Engineer,International,CS7,1,,,1,1,,1,1,,1
